@@ -1,0 +1,19 @@
+{
+  "source_image": "/Users/iwongyeong/Downloads/제작 과정/아데/MC-13.jpg",
+  "page_size": [
+    4962,
+    3506
+  ],
+  "panels": [
+    {
+      "id": "panel_001",
+      "bbox": [
+        711,
+        96,
+        1940,
+        1477
+      ],
+      "path": "panels/panel_001.png"
+    }
+  ]
+}

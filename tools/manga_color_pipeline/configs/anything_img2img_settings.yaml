@@ -1,0 +1,34 @@
+split:
+  threshold: 215
+  min_area_ratio: 0.015
+  max_area_ratio: 0.82
+  min_width_ratio: 0.08
+  min_height_ratio: 0.08
+  border_padding: 0
+  left_sheet_protection: true
+  left_sheet_max_width_ratio: 0.18
+  left_sheet_full_height_ratio: 0.72
+
+continuity:
+  character_notes: >-
+    Keep the same palette across panels: dark hair, blue-gray action shadows,
+    warm skin, muted cloth colors, and manga-style cel shading.
+
+comfy:
+  server: http://127.0.0.1:8188
+  workflow_path: configs/anything_img2img_api.json
+  poll_interval: 1.0
+  timeout: 600
+  nodes:
+    load_image: "1"
+    positive_prompt: "3"
+    negative_prompt: "4"
+    sampler: "6"
+    save_image: "8"
+  sampler:
+    seed: 2026051914
+    steps: 20
+    cfg: 7.0
+    sampler_name: euler
+    scheduler: normal
+    denoise: 0.65

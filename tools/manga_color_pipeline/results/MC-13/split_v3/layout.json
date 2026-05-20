@@ -1,0 +1,199 @@
+{
+  "source_image": "/Users/iwongyeong/Downloads/제작 과정/아데/MC-13.jpg",
+  "page_size": [
+    4962,
+    3506
+  ],
+  "panels": [
+    {
+      "id": "panel_001",
+      "bbox": [
+        710,
+        96,
+        761,
+        274
+      ],
+      "path": "panels/panel_001.png"
+    },
+    {
+      "id": "panel_002",
+      "bbox": [
+        1471,
+        96,
+        1180,
+        274
+      ],
+      "path": "panels/panel_002.png"
+    },
+    {
+      "id": "panel_003",
+      "bbox": [
+        710,
+        370,
+        761,
+        383
+      ],
+      "path": "panels/panel_003.png"
+    },
+    {
+      "id": "panel_004",
+      "bbox": [
+        1471,
+        370,
+        1180,
+        1203
+      ],
+      "path": "panels/panel_004.png"
+    },
+    {
+      "id": "panel_005",
+      "bbox": [
+        2685,
+        361,
+        2153,
+        852
+      ],
+      "path": "panels/panel_005.png"
+    },
+    {
+      "id": "panel_006",
+      "bbox": [
+        710,
+        753,
+        761,
+        820
+      ],
+      "path": "panels/panel_006.png"
+    },
+    {
+      "id": "panel_007",
+      "bbox": [
+        2685,
+        1213,
+        1036,
+        833
+      ],
+      "path": "panels/panel_007.png"
+    },
+    {
+      "id": "panel_008",
+      "bbox": [
+        3721,
+        1213,
+        1117,
+        677
+      ],
+      "path": "panels/panel_008.png"
+    },
+    {
+      "id": "panel_009",
+      "bbox": [
+        710,
+        1573,
+        568,
+        500
+      ],
+      "path": "panels/panel_009.png"
+    },
+    {
+      "id": "panel_010",
+      "bbox": [
+        1278,
+        1573,
+        674,
+        500
+      ],
+      "path": "panels/panel_010.png"
+    },
+    {
+      "id": "panel_011",
+      "bbox": [
+        1952,
+        1573,
+        699,
+        500
+      ],
+      "path": "panels/panel_011.png"
+    },
+    {
+      "id": "panel_012",
+      "bbox": [
+        710,
+        2073,
+        440,
+        643
+      ],
+      "path": "panels/panel_012.png"
+    },
+    {
+      "id": "panel_013",
+      "bbox": [
+        1150,
+        2073,
+        1501,
+        1063
+      ],
+      "path": "panels/panel_013.png"
+    },
+    {
+      "id": "panel_014",
+      "bbox": [
+        2685,
+        2046,
+        1036,
+        320
+      ],
+      "path": "panels/panel_014.png"
+    },
+    {
+      "id": "panel_015",
+      "bbox": [
+        3721,
+        1890,
+        542,
+        1242
+      ],
+      "path": "panels/panel_015.png"
+    },
+    {
+      "id": "panel_016",
+      "bbox": [
+        4263,
+        1890,
+        575,
+        1242
+      ],
+      "path": "panels/panel_016.png"
+    },
+    {
+      "id": "panel_017",
+      "bbox": [
+        2685,
+        2366,
+        1036,
+        222
+      ],
+      "path": "panels/panel_017.png"
+    },
+    {
+      "id": "panel_018",
+      "bbox": [
+        710,
+        2716,
+        440,
+        420
+      ],
+      "path": "panels/panel_018.png"
+    },
+    {
+      "id": "panel_019",
+      "bbox": [
+        2685,
+        2588,
+        1036,
+        544
+      ],
+      "path": "panels/panel_019.png"
+    }
+  ]
+}

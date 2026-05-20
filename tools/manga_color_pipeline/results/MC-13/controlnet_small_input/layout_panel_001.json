@@ -1,0 +1,19 @@
+{
+  "source_image": "outputs/MC-13/controlnet_small_input/panels/panel_001.png",
+  "page_size": [
+    768,
+    584
+  ],
+  "panels": [
+    {
+      "id": "panel_001",
+      "bbox": [
+        0,
+        0,
+        768,
+        584
+      ],
+      "path": "panels/panel_001.png"
+    }
+  ]
+}

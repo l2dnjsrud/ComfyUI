@@ -1,0 +1,26 @@
+presets:
+  default:
+    positive: >-
+      Colorize this manga panel with clean anime cel shading. Preserve the exact
+      black line art, panel composition, camera angle, character identity,
+      outfit design, speech bubbles, text, speed lines, impact effects, and
+      background details. Keep character hair, skin, clothing, props, and
+      lighting consistent across every panel on the page. Use controlled colors,
+      readable shadows, natural material separation, and a professional manga
+      page finish.
+    negative: >-
+      changed line art, changed pose, changed character identity, different
+      outfit, inconsistent hair color, inconsistent clothing color, inconsistent
+      lighting, extra fingers, missing hands, distorted face, cropped panel,
+      changed speech bubble, rewritten text, extra text, extra panels, watermark,
+      logo, muddy colors, blurry, photorealistic, painterly smear
+  warm_action:
+    positive: >-
+      Colorize this manga panel with clean anime cel shading and warm dramatic
+      action lighting. Preserve all line art, bubbles, text, speed lines, panel
+      composition, poses, and camera angle. Keep the same character palette,
+      outfit colors, skin tones, and lighting direction across panels.
+    negative: >-
+      changed drawing, altered layout, inconsistent character colors, inconsistent
+      costume, rewritten text, damaged bubbles, photorealistic, blurry, muddy,
+      cropped, watermark

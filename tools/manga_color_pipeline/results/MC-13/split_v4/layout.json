@@ -1,0 +1,69 @@
+{
+  "source_image": "/Users/iwongyeong/Downloads/제작 과정/아데/MC-13.jpg",
+  "page_size": [
+    4962,
+    3506
+  ],
+  "panels": [
+    {
+      "id": "panel_001",
+      "bbox": [
+        711,
+        96,
+        1940,
+        274
+      ],
+      "path": "panels/panel_001.png"
+    },
+    {
+      "id": "panel_002",
+      "bbox": [
+        711,
+        370,
+        1940,
+        1203
+      ],
+      "path": "panels/panel_002.png"
+    },
+    {
+      "id": "panel_003",
+      "bbox": [
+        2685,
+        361,
+        2153,
+        857
+      ],
+      "path": "panels/panel_003.png"
+    },
+    {
+      "id": "panel_004",
+      "bbox": [
+        711,
+        1573,
+        1940,
+        1563
+      ],
+      "path": "panels/panel_004.png"
+    },
+    {
+      "id": "panel_005",
+      "bbox": [
+        2685,
+        1218,
+        1036,
+        1914
+      ],
+      "path": "panels/panel_005.png"
+    },
+    {
+      "id": "panel_006",
+      "bbox": [
+        3721,
+        1218,
+        1117,
+        1914
+      ],
+      "path": "panels/panel_006.png"
+    }
+  ]
+}

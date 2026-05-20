@@ -1,0 +1,269 @@
+{
+  "source_image": "/Users/iwongyeong/Downloads/제작 과정/아데/MC-13.jpg",
+  "page_size": [
+    4962,
+    3506
+  ],
+  "panels": [
+    {
+      "id": "panel_001",
+      "bbox": [
+        710,
+        96,
+        761,
+        276
+      ],
+      "path": "panels/panel_001.png"
+    },
+    {
+      "id": "panel_002",
+      "bbox": [
+        1471,
+        96,
+        1180,
+        276
+      ],
+      "path": "panels/panel_002.png"
+    },
+    {
+      "id": "panel_003",
+      "bbox": [
+        710,
+        372,
+        1941,
+        154
+      ],
+      "path": "panels/panel_003.png"
+    },
+    {
+      "id": "panel_004",
+      "bbox": [
+        710,
+        526,
+        1941,
+        187
+      ],
+      "path": "panels/panel_004.png"
+    },
+    {
+      "id": "panel_005",
+      "bbox": [
+        2685,
+        361,
+        1422,
+        152
+      ],
+      "path": "panels/panel_005.png"
+    },
+    {
+      "id": "panel_006",
+      "bbox": [
+        2685,
+        513,
+        855,
+        700
+      ],
+      "path": "panels/panel_006.png"
+    },
+    {
+      "id": "panel_007",
+      "bbox": [
+        3540,
+        513,
+        567,
+        700
+      ],
+      "path": "panels/panel_007.png"
+    },
+    {
+      "id": "panel_008",
+      "bbox": [
+        4107,
+        361,
+        731,
+        436
+      ],
+      "path": "panels/panel_008.png"
+    },
+    {
+      "id": "panel_009",
+      "bbox": [
+        710,
+        713,
+        760,
+        860
+      ],
+      "path": "panels/panel_009.png"
+    },
+    {
+      "id": "panel_010",
+      "bbox": [
+        1470,
+        713,
+        1181,
+        860
+      ],
+      "path": "panels/panel_010.png"
+    },
+    {
+      "id": "panel_011",
+      "bbox": [
+        4107,
+        797,
+        731,
+        416
+      ],
+      "path": "panels/panel_011.png"
+    },
+    {
+      "id": "panel_012",
+      "bbox": [
+        2685,
+        1213,
+        1036,
+        617
+      ],
+      "path": "panels/panel_012.png"
+    },
+    {
+      "id": "panel_013",
+      "bbox": [
+        3721,
+        1213,
+        452,
+        698
+      ],
+      "path": "panels/panel_013.png"
+    },
+    {
+      "id": "panel_014",
+      "bbox": [
+        4173,
+        1213,
+        665,
+        698
+      ],
+      "path": "panels/panel_014.png"
+    },
+    {
+      "id": "panel_015",
+      "bbox": [
+        710,
+        1573,
+        592,
+        500
+      ],
+      "path": "panels/panel_015.png"
+    },
+    {
+      "id": "panel_016",
+      "bbox": [
+        1302,
+        1573,
+        472,
+        500
+      ],
+      "path": "panels/panel_016.png"
+    },
+    {
+      "id": "panel_017",
+      "bbox": [
+        1774,
+        1573,
+        877,
+        500
+      ],
+      "path": "panels/panel_017.png"
+    },
+    {
+      "id": "panel_018",
+      "bbox": [
+        2685,
+        1830,
+        1036,
+        536
+      ],
+      "path": "panels/panel_018.png"
+    },
+    {
+      "id": "panel_019",
+      "bbox": [
+        3721,
+        1911,
+        1117,
+        465
+      ],
+      "path": "panels/panel_019.png"
+    },
+    {
+      "id": "panel_020",
+      "bbox": [
+        710,
+        2073,
+        435,
+        558
+      ],
+      "path": "panels/panel_020.png"
+    },
+    {
+      "id": "panel_021",
+      "bbox": [
+        1145,
+        2073,
+        436,
+        1063
+      ],
+      "path": "panels/panel_021.png"
+    },
+    {
+      "id": "panel_022",
+      "bbox": [
+        1581,
+        2073,
+        1070,
+        1063
+      ],
+      "path": "panels/panel_022.png"
+    },
+    {
+      "id": "panel_023",
+      "bbox": [
+        2685,
+        2366,
+        1036,
+        222
+      ],
+      "path": "panels/panel_023.png"
+    },
+    {
+      "id": "panel_024",
+      "bbox": [
+        3721,
+        2376,
+        1117,
+        756
+      ],
+      "path": "panels/panel_024.png"
+    },
+    {
+      "id": "panel_025",
+      "bbox": [
+        710,
+        2631,
+        435,
+        505
+      ],
+      "path": "panels/panel_025.png"
+    },
+    {
+      "id": "panel_026",
+      "bbox": [
+        2685,
+        2588,
+        1036,
+        544
+      ],
+      "path": "panels/panel_026.png"
+    }
+  ]
+}
